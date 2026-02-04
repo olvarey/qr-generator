@@ -1,0 +1,19 @@
+[project]
+name = "qr-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "qrcode[pil]",
+]
+
+[project.scripts]
+qr-generator = "qr_generator.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
